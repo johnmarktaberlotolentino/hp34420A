@@ -1,0 +1,5 @@
+{
+  "name": "HP 34420A Real-Time Plotter",
+  "description": "A real-time data visualization dashboard for the Hewlett Packard 34420A Nano-Volt / Micro-Ohm Meter using the Web Serial API.",
+  "requestFramePermissions": ["serial"]
+}
